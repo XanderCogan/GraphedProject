@@ -9,3 +9,7 @@ __pycache__/
 data/out/*.csv
 .graphed/
 
+
+# Practice and prep material: never published
+private/
+CLAUDE.local.md
