@@ -1,5 +1,5 @@
 """
-Synthetic data generator for Halcyon Botanicals (fictional Shopify DTC brand). v3.
+Synthetic data generator for Halcyon Botanicals (fictional Shopify DTC brand).
 
 Simulates the brand from launch (2024-10-02) to 2026-10-23 so Shopify has full history and
 customers' orders_count / total_spent reconcile to the orders table. Ad platform, GA4 and
@@ -11,7 +11,6 @@ Timestamps are UTC (connectors normalize). The store runs on America/Chicago.
 Deterministic (seeded). Run:  python data/generator/generate.py
 
 Five problems are planted on purpose. See customer/brief.md for the answer key.
-See data/realism-audit.md for what v3 fixed versus v2.
 """
 from __future__ import annotations
 

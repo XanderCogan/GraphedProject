@@ -2,7 +2,7 @@
 
 One customer taken from kickoff call to live dashboard on Graphed, plus the playbook that makes the next customer take two days instead of five.
 
-Built in a day for Graphed's first FDE role. The customer is fictional. The pipes are real: Graphed CLI, Graphed warehouse (ClickHouse), a Graphed Cloud project deployed from `graphed.yaml`, and `@graphed-inc/sdk` for every query.
+The customer is fictional. The pipes are real: Graphed CLI, Graphed warehouse (ClickHouse), a Graphed Cloud project deployed from `graphed.yaml`, and `@graphed-inc/sdk` for every query.
 
 ## The customer
 
@@ -29,7 +29,6 @@ The founder's spreadsheet is in the data too, with their arithmetic, so the dash
 | `playbook/04-five-day-deployment.md` | Day-by-day runbook, and why deployment two takes two days. |
 | `playbook/05-findings-note-template.md` | The one-page note to the founder, blank and filled in for Halcyon. |
 | `data/generator/generate.py` | Deterministic generator for 24 months of Shopify history and 7 months of Meta, Google Ads, GA4, Klaviyo and spreadsheet exports. |
-| `data/realism-audit.md` | 31 ways the first version would have been spotted as synthetic, and what changed. |
 | `data/load_supabase.py` | Loads the CSVs into Postgres, which Graphed's Postgres connector syncs into the warehouse. |
 | `halcyon/` | The Graphed Cloud project. `packages/core/src/warehouse.ts` holds every query. `packages/dashboard/app/monday/` is the board. `packages/core/src/meta-ads/` is the agent. `clients/static-ads/` is the creative. |
 | `customer/findings-note.md` | The one-page note to the founder, every number from the live warehouse. |
@@ -58,7 +57,7 @@ It recommends and never writes to Meta: there is no Meta credential on the proje
 
 ## The static ads
 
-Five 1080x1350 statics for prospecting, each aimed at something none of the account's 17 ads say to a cold audience: a sugar comparison with wine, the subscription offer, the 3-pack as a host gift, price per glass against a bar, and the next morning without a medical claim. Style guide, ideas, prompts and finals are in `halcyon/clients/static-ads/`. Generated with GPT Image 2 through Graphed Tools and recorded in the project's `skill_asset` table so a later agent can find them in project storage. The review notes in `ideas.md` list what the model got wrong and how it was fixed.
+Five 1080x1350 statics for prospecting, each aimed at something none of the account's 17 ads say to a cold audience: a sugar comparison with wine, the subscription offer, the 3-pack as a host gift, price per glass against a bar, and the next morning without a medical claim. Style guide, ideas, prompts and finals are in `halcyon/clients/static-ads/`. Generated with GPT Image 2 through Graphed Tools and recorded in the project's `skill_asset` table so a later agent can find them in project storage. The review notes in `ideas.md` record the renders, the crops and the label rule every prompt carries.
 
 ## Run it
 

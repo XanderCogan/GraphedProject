@@ -46,7 +46,7 @@ These are the issues an FDE would find in the first week. Each one is seeded int
 
 - Shopify tables carry the full history since launch, so `orders_count` and `total_spent` on customers reconcile to the orders table. Meta, Google, GA4, Klaviyo and the Monday sheet start at 2026-04-01, the connector backfill window.
 - Timestamps are UTC. The store runs on America/Chicago. Subscription renewals batch-charge around 05:00 store time.
-- Emails are anonymized to `customer{id}@example.com`. Everything else (cities, tax, refunds, promos, creative rotation, list growth) is simulated to look like a real account. `data/realism-audit.md` lists what was checked.
+- Emails are anonymized to `customer{id}@example.com`. Everything else (cities, tax, refunds, promos, creative rotation, list growth) is simulated to look like a real account.
 
 ## What a successful deployment looks like
 

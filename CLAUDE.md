@@ -9,11 +9,6 @@ This is a public repository: a forward-deployed-engineer work sample built on Gr
 - `data/generator/generate.py` — deterministic synthetic data; `data/load_supabase.py` loads it into Postgres for the Graphed connector.
 - `halcyon/` — the Graphed Cloud project (`graphed.yaml`, Next.js dashboard, `@graphed-inc/sdk` queries in `packages/core/src/warehouse.ts`). It has its own `AGENTS.md`.
 
-## Working notes
-
-
 ## Rules
 
-- `private/` and `CLAUDE.local.md` are gitignored on purpose. Never add them.
 - Check `git status` before any push. Ask before any force-push.
-- Graphed CLI commands need a paid plan; see the README for the current blocker.
