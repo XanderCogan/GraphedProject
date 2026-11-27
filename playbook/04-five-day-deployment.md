@@ -28,10 +28,10 @@ The rule underneath all of it: **find what's wrong with the numbers before you t
 - Panels, in this order, because this is the order the founder will read:
   1. New-customer CAC by week, true, with their old number as a second line.
   2. Meta-reported purchases vs Shopify orders, with the step change marked.
-  3. New vs returning vs subscription renewal orders.
-  4. Spend and new customers by campaign, with renamed campaigns merged.
-  5. Discount code redemptions and AOV.
-  6. Creative fatigue table: frequency, CTR vs launch, flag.
+  3. New vs returning vs subscription renewal orders, next to reported CPA by ad set.
+  4. Creative fatigue table: frequency, CTR vs launch, flag.
+  5. Discount code redemptions by week, with referrers.
+  6. Orders by campaign name, so renames show up as one campaign under two names.
 - Deploy: `graphed deploy`. Private by default behind the Graphed gateway. Send the launch URL.
 
 **Done when:** the founder has opened it. Not when it's deployed. Ask them to open it on the call.

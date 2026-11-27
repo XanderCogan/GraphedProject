@@ -3,8 +3,8 @@
 Per-client configuration for plugins lives here, one directory per plugin:
 
 ```
-clients/seo/client.config.json
-clients/google-ads/client.config.json
+clients/meta-ads/client.config.json     # scope, thresholds and model for the Meta ads agent
+clients/static-ads/                     # style guide, ideas, prompts and finals for the statics
 ```
 
 Plugin code resolves these files relative to the project root (the directory

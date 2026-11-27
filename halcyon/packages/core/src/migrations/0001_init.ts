@@ -1,7 +1,7 @@
 import { Kysely, sql } from "kysely";
 
-// Example table written by the example-daily cron job and rendered by the
-// dashboard home page. Replace it with your own schema as you build.
+// The scaffold's initial migration, kept because it has been applied.
+// Its example table is dropped again in 0003.
 //
 // Migrations are numbered TypeScript modules (0002_*.ts, 0003_*.ts, ...)
 // exporting up/down, applied once in order by `npm run db:migrate` (Kysely

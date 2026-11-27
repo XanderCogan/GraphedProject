@@ -52,6 +52,6 @@ These are the issues an FDE would find in the first week. Each one is seeded int
 
 - Shopify, Meta, GA4 and Klaviyo synced into the Graphed warehouse.
 - A dashboard the founder opens on Monday instead of the spreadsheet: true new-customer CAC, blended vs new ROAS, Meta-reported vs Shopify-verified purchases, subscription vs one-time split, discount code leakage.
-- Facebook Ads agent deployed and scoped to prospecting campaigns only, with the frequency and CTR thresholds from issue 5.
-- Static-ads skill run against the three angles their current creative doesn't cover.
+- Meta ads agent deployed and scoped to prospecting campaigns only, with the frequency and CTR thresholds from issue 5.
+- New static ads aimed at the angles their current creative doesn't cover.
 - A one-page "what we found" note to the founder, plus a fix list for the media buyer.
