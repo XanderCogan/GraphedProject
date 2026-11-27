@@ -8,8 +8,3 @@ __pycache__/
 *.pyc
 data/out/*.csv
 .graphed/
-
-# Local-only
-*transcript.txt
-private/
-CLAUDE.local.md
